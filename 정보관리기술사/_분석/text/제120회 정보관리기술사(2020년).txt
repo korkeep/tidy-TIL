@@ -1,0 +1,158 @@
+국가기술자격기술사시험문제
+기술사
+제120 회
+제1 교시
+(시험시간: 100분)
+분
+야
+정보통신
+종목
+정보관리기술사
+수험
+번호
+성
+명
+※ 다음문제중10문제를선택하여설명하시오.
+(각10점)
+1. 바코드(Barcode)와QR코드(Quick Response Code)
+2. 스크래핑(Scraping)과API(Application Programming Interface) 기술
+3. 무자각지속인증(Implicit Continuous Authentication)
+4. 앰비언트커머스(Ambient Commerce)
+5. 국제은행간통신협회(SWIFT)의Pay Later API 표준
+6. 가상물리시스템(Cyber Physical System)의구축절차
+7. 스마트팩토리시스템(Smart Factory System)
+8. RAID 0, RAID 1, RAID 5, RAID 6
+9. 해쉬알고리즘(Hash Algorithm)의특성및종류
+10. 카오스테스트(Chaos Test)
+11. 정규표현식(Regular Expression)과유한오토마타(Finite Automata)
+12. CPU(Central Processing Unit)와GPGPU(General-Purpose computing on Graphics
+Processing Units)
+13. 워크플로우관리(Workflow Management)의백필(Backfill)
+1 - 1
+
+국가기술자격기술사시험문제
+기술사
+제120 회
+제2 교시
+(시험시간: 100분)
+분
+야
+정보통신
+종목
+정보관리기술사
+수험
+번호
+성
+명
+※ 다음문제중4문제를선택하여설명하시오.
+(각25점)
+1. 바이오정보분산관리와관련하여다음을설명하시오.
+가. 개념, 필요성및특징
+나. 처리과정별보안위협및대책
+다. 적용사례및전망
+2. 마이데이터(MyData) 산업과관련하여다음을설명하시오.
+가. 마이데이터및마이데이터산업의개념
+나. 필요성과특징
+다. 마이데이터산업주체별역할과처리흐름
+라. 적용시문제점과해결방안
+3. 모놀리스(Monolith)와마이크로서비스(Microservice) 아키텍처의개념을비교하여설명하고
+데브옵스(DevOps) 구현시의장·단점에대하여설명하시오.
+4. 가상머신(Virtual Machine)과컨테이너(Container)를비교하여설명하시오.
+2 - 1
+
+국가기술자격기술사시험문제
+기술사
+제120 회
+제2 교시
+(시험시간: 100분)
+분
+야
+정보통신
+종목
+정보관리기술사
+수험
+번호
+성
+명
+5. 스마트팩토리(Smart Factory)의정보시스템구축사업을통해얻을수있는성과측정
+항목을생산성(Productivity), 품질(Quality), 비용(Cost), 납기(Delivery)의4가지관점으로
+구분하여
+설명하고
+매출(Revenue),
+원가(Cost),
+이익(Profit)에
+미치는
+상관관계를
+설명하시오.
+6. 대기행렬시스템(Queue System)의개념을설명하고, 처리기법을예를들어설명하시오.
+2 - 2
+
+국가기술자격기술사시험문제
+기술사
+제120 회
+제3 교시
+(시험시간: 100분)
+분
+야
+정보통신
+종목
+정보관리기술사
+수험
+번호
+성
+명
+※ 다음문제중4문제를선택하여설명하시오.
+(각25점)
+1. QR코드기반의결제방식과관련하여다음을설명하시오.
+가. MPM(Merchant Presented Mode)/CPM(Customer Presented Mode) 비교
+나. 도입시보안고려사항및시사점
+2. 레그테크(Regtech)와관련하여다음을설명하시오.
+가. 레그테크정의와필요성
+나. 주요특징
+다. 추진동향및도입시고려사항
+3. 머신러닝(Machine Learning)에서활용되는앙상블(Ensemble) 기법을설명하시오.
+4.
+네트워크
+가상화
+기술인
+VLAN(Virtual
+LAN),
+VPN(Virtual
+Private
+Network),
+NFV(Network Function Virtualization)를비교하여설명하시오.
+5. 소프트웨어아키텍처(Architecture)의모델유형에대하여설명하시오.
+6. 클라우드컴퓨팅서비스에대한공공기관의보안인증제도를설명하시오.
+1 - 1
+
+국가기술자격기술사시험문제
+기술사
+제120 회
+제4 교시
+(시험시간: 100분)
+분
+야
+정보통신
+종목
+정보관리기술사
+수험
+번호
+성
+명
+※ 다음문제중4문제를선택하여설명하시오.
+(각25점)
+1. 정보시스템의사용자인증요소(User Authentication Factor)와관련하여다음을설명하시오.
+가. 사용자인증의정의및필요성
+나. 사용자인증의절차
+다. 사용자인증요소별특징
+2. 오픈뱅킹(Open Banking)과관련하여다음을설명하시오.
+가. 개념및등장배경
+나. 구성주체및역할
+다. 기대효과및시장전망
+3. 딥러닝(Deep Learning)의파라미터(Parameter)와하이퍼파라미터(Hyperparameter)를
+비교하고, 하이퍼파라미터의튜닝방법을설명하시오.
+4. 웹서비스를제공하기위하여여러서버에데이터를복제하는경우의복제유형에
+대하여설명하시오.
+5. 개인정보의비식별조치가이드라인에대하여설명하시오.
+6. 블록체인플랫폼구축과정에서성능및보안측면의고려사항을설명하시오.
+1 - 1
